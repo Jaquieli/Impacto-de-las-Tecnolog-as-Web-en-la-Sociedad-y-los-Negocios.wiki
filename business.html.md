@@ -1,7 +1,1 @@
-<iframe width="560" height="315"
-
-src="https://www.youtube.com/embed/jV_u7icWsl0?si=QnzBqLn4GfR-kWhL" title="YouTube video player" frameborder="0" 
-
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; 
-
-picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[El impacto de las nuevas tecnologías en las empresas](https://youtu.be/jV_u7icWsl0?feature=shared)
